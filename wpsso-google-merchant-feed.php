@@ -16,7 +16,7 @@
  * Requires At Least: 6.0
  * Tested Up To: 7.2
  * WC Tested Up To: 11.4.1
- * Version: 9.15.0-dev.1
+ * Version: 9.15.0-rc.1
  *
  * Version Numbering: {major}.{minor}.{bugfix}[-{stage}.{level}]
  *
