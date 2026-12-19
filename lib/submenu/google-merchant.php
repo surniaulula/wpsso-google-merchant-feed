@@ -96,19 +96,19 @@ if ( ! class_exists( 'WpssoGmfSubmenuGoogleMerchant' ) && class_exists( 'WpssoAd
 					/*
 					 * See https://support.google.com/merchants/answer/7052112?hl=en#shipping_and_returns.
 					 */
-					$table_rows[ 'gmf_add_shipping' ] = $this->form->get_tr_hide( $in_view = 'basic', 'gmf_add_shipping' ) .
+					$table_rows[ 'gmf_add_shipping' ] = '' .
 						$this->form->get_th_html( _x( 'Include Shipping', 'option label', 'wpsso-google-merchant-feed' ),
 							$css_class = '', $css_id = 'gmf_add_shipping' ) .
 						'<td>' . $this->form->get_checkbox( 'gmf_add_shipping' ) . ' ' .
 							_x( '(not recommended - see help for warning)', 'option comment', 'wpsso-google-merchant-feed' ) . '</td>';
 
-					$table_rows[ 'gmf_feed_exp_secs' ] = $this->form->get_tr_hide( $in_view = 'basic', 'gmf_feed_exp_secs' ) .
+					$table_rows[ 'gmf_feed_exp_secs' ] = '' .
 						$this->form->get_th_html( _x( 'XML Cache Expiration', 'option label', 'wpsso-google-merchant-feed' ),
 							$css_class = '', $css_id = 'gmf_feed_exp_secs' ) .
 						'<td>' . $this->form->get_input( 'gmf_feed_exp_secs', 'medium' ) . ' ' .
 							_x( 'seconds', 'option comment', 'wpsso-google-merchant-feed' ) . '</td>';
 
-					$table_rows[ 'gmf_feed_format' ] = $this->form->get_tr_hide( $in_view = 'basic', 'gmf_feed_format' ) .
+					$table_rows[ 'gmf_feed_format' ] = '' .
 						$this->form->get_th_html( _x( 'XML Format', 'option label', 'wpsso-google-merchant-feed' ),
 							$css_class = '', $css_id = 'gmf_feed_format' ) .
 						'<td>' . $this->form->get_select( 'gmf_feed_format', $this->p->cf[ 'form' ][ 'feed_formats' ], 'medium' ) . '</td>';
@@ -194,13 +194,13 @@ if ( ! class_exists( 'WpssoGmfSubmenuGoogleMerchant' ) && class_exists( 'WpssoAd
 							$css_class = '', $css_id = 'gmf_store_code' ) .
 						'<td>' . $this->form->get_input( 'gmf_store_code', 'medium' ) . '</td>';
 
-					$table_rows[ 'gmf_inventory_exp_secs' ] = $this->form->get_tr_hide( $in_view = 'basic', 'gmf_inventory_exp_secs' ) .
+					$table_rows[ 'gmf_inventory_exp_secs' ] = '' .
 						$this->form->get_th_html( _x( 'XML Cache Expiration', 'option label', 'wpsso-google-merchant-feed' ),
 							$css_class = '', $css_id = 'gmf_inventory_exp_secs' ) .
 						'<td>' . $this->form->get_input( 'gmf_inventory_exp_secs', 'medium' ) . ' ' .
 							_x( 'seconds', 'option comment', 'wpsso-google-merchant-feed' ) . '</td>';
 
-					$table_rows[ 'gmf_inventory_format' ] = $this->form->get_tr_hide( $in_view = 'basic', 'gmf_inventory_format' ) .
+					$table_rows[ 'gmf_inventory_format' ] = '' .
 						$this->form->get_th_html( _x( 'XML Format', 'option label', 'wpsso-google-merchant-feed' ),
 							$css_class = '', $css_id = 'gmf_inventory_format' ) .
 						'<td>' . $this->form->get_select( 'gmf_inventory_format', $this->p->cf[ 'form' ][ 'feed_formats' ], 'medium' ) . '</td>';
