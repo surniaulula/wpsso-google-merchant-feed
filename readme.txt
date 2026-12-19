@@ -12,7 +12,7 @@ Requires Plugins: wpsso
 Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
-WC Tested Up To: 11.3
+WC Tested Up To: 11.4.1
 Stable Tag: 9.14.0
 
 Google Merchant product and inventory feed XML for WooCommerce and custom product pages, including multilingual support.
@@ -145,6 +145,21 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 
 <h3>Changelog / Release Notes</h3>
 
+**Version 9.15.0-dev.1 (TBD)**
+
+* **New Features**
+	* None.
+* **Improvements**
+	* None.
+* **Bugfixes**
+	* None.
+* **Developer Notes**
+	* None.
+* **Requires At Least**
+	* PHP v7.4.33.
+	* WordPress v6.0.
+	* WPSSO Core v22.9.0-dev.1.
+
 **Version 9.14.0 (2025/08/03)**
 
 * **New Features**
@@ -160,148 +175,13 @@ Version components: `{major}.{minor}.{bugfix}[-{stage}.{level}]`
 	* WordPress v6.0.
 	* WPSSO Core v21.4.1.
 
-**Version 9.13.0 (2025/06/22)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* Added information about product inclusion criteria in the SSO &gt; Google Merchant settings page.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* None.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v21.0.0.
-
-**Version 9.12.0 (2025/04/09)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* None.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Added a new `WPSSOGMF_ADMIN_FEED_XML_STATS` constant (false by default).
-	* Removed the `WPSSOGMF_XML_INFO_DISABLE` constant.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v18.20.0.
-
-**Version 9.11.0 (2024/12/11)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* None.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Updated vendor/sabre/uri v2.3.4 to v3.0.2.
-	* Updated vendor/sabre/xml v2.2.11 to v4.0.6.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v18.18.2.
-
-**Version 9.10.0 (2024/12/01)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* Added a check for the required PHP XMLReader and XMLWriter extensions.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Updated vendor/sabre/uri v2.3.3 to v2.3.4.
-	* Updated vendor/sabre/xml v2.2.6 to v2.2.11.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v18.18.2.
-
-**Version 9.9.0 (2024/11/06)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* None.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Added support for a new `WPSSOGMF_CACHE_REFRESH_MAX_TIME` constant.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v18.17.0.
-
-**Version 9.8.0 (2024/11/01)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* Added progress information to the notification message when refreshing the cache.
-* **Bugfixes**
-	* Fixed missing image size option under the SSO &gt; Advanced &gt; Plugin Settings metabox &gt; Image Sizes tab.
-* **Developer Notes**
-	* Added a new 'wpsso_gmf_add_shipping' filter.
-	* Added a new `WPSSOGMF_XML_INFO_DISABLE` constant.
-	* Moved the cache clearing process from 'wpsso_refresh_post_cache' to 'wpsso_clear_post_cache'.
-	* Updated `WpssoGmfXml::cache_refreshed_notice()` to save progress information for each locale processed.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v18.16.0.
-
-**Version 9.7.0 (2024/08/25)**
-
-* **New Features**
-	* None.
-* **Improvements**
-	* None.
-* **Bugfixes**
-	* None.
-* **Developer Notes**
-	* Changed the main instantiation action hook from 'init_objects' to 'init_objects_preloader'.
-* **Requires At Least**
-	* PHP v7.4.33.
-	* WordPress v5.9.
-	* WPSSO Core v18.10.0.
-
 == Upgrade Notice ==
+
+= 9.15.0-dev.1 =
+
+(TBD) None.
 
 = 9.14.0 =
 
 (2025/08/03) Added information about the WPSSOGMF_ADMIN_FEED_XML_STATS constant the SSO &gt; Google Merchant settings page.
-
-= 9.13.0 =
-
-(2025/06/22) Added information about product inclusion criteria in the SSO &gt; Google Merchant settings page.
-
-= 9.12.0 =
-
-(2025/04/09) Added a new `WPSSOGMF_ADMIN_FEED_XML_STATS` constant (false by default).
-
-= 9.11.0 =
-
-(2024/12/11) Updated vendor/sabre/uri and vendor/sabre/xml.
-
-= 9.10.0 =
-
-(2024/12/01) Added a check for the required PHP XMLReader and XMLWriter extensions.
-
-= 9.9.0 =
-
-(2024/11/06) Added support for a new `WPSSOGMF_CACHE_REFRESH_MAX_TIME` constant.
-
-= 9.8.0 =
-
-(2024/11/01) Added progress information to the notification message when refreshing the cache.
-
-= 9.7.0 =
-
-(2024/08/25) Changed the main instantiation action hook from 'init_objects' to 'init_objects_preloader'.
 
