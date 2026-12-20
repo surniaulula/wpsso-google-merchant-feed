@@ -16,7 +16,7 @@ if ( ! class_exists( 'WpssoGmfXml' ) ) {
 
 		static public function cache_refreshed_notice( $notice_msg = '' ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -72,7 +72,7 @@ if ( ! class_exists( 'WpssoGmfXml' ) ) {
 		 */
 		static public function clear_cache( $request_locale = null, $request_type = 'feed' ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -99,7 +99,7 @@ if ( ! class_exists( 'WpssoGmfXml' ) ) {
 
 		static public function get( $request_locale = null, $request_type = 'feed', $request_format = 'atom' ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -300,7 +300,7 @@ if ( ! class_exists( 'WpssoGmfXml' ) ) {
 		 */
 		static private function add_feed_item( &$feed, $mt_single, $request_type = 'feed', $request_format = 'atom' ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -356,7 +356,7 @@ if ( ! class_exists( 'WpssoGmfXml' ) ) {
 
 		static private function add_item_images( &$item, $mt_single ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -380,7 +380,7 @@ if ( ! class_exists( 'WpssoGmfXml' ) ) {
 		 */
 		static private function add_item_shipping( &$item, $mt_single, $request_type, $request_format ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -467,7 +467,7 @@ if ( ! class_exists( 'WpssoGmfXml' ) ) {
 
 		static private function get_mt_single_shipping( $mt_single ) {
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 
@@ -578,7 +578,7 @@ if ( ! class_exists( 'WpssoGmfXml' ) ) {
 
 		static private function sanitize_mt_array( &$mt_single ) {	// Pass by reference is OK.
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			if ( $wpsso->debug->enabled ) {
 

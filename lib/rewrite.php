@@ -89,7 +89,7 @@ if ( ! class_exists( 'WpssoGmfRewrite' ) ) {
 				return;
 			}
 
-			$wpsso =& Wpsso::get_instance();
+			$wpsso = Wpsso::get_instance();
 
 			$request_type   = get_query_var( 'feed_type' );
 			$request_format = get_query_var( 'feed_format' );
