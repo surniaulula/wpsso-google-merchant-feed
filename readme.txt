@@ -12,7 +12,7 @@ Requires Plugins: wpsso
 Requires PHP: 7.4.33
 Requires At Least: 6.0
 Tested Up To: 7.2
-WC Tested Up To: 11.4.1
+WC Tested Up To: 11.4.2
 Stable Tag: 9.17.0
 
 Google Merchant product and inventory feed XML for WooCommerce and custom product pages, including multilingual support.
